@@ -23,7 +23,7 @@ const upload = multer({
 
 // Home page
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "Index.html"));
+  res.sendFile(path.join(__dirname, "index.html"));
 });
 
 // Health check
